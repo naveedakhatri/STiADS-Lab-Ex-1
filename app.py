@@ -11,7 +11,10 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🏠 Rental Real Estate Calculator")
+st.title("Naveed Ahmed Khatri - M152520004")
+
+st.header("🏠 Rental Real Estate Calculator")
+
 st.caption("Adjust the property inputs and view your results instantly.")
 
 # --------------------------------------------------
