@@ -32,30 +32,30 @@ with left_column:
     st.subheader("📋 Property Inputs")
 
     house_price = st.slider(
-        "House Price ($)",
+        "House Price (RM)",
         min_value=50000,
         max_value=1000000,
         value=300000,
         step=5000,
-        format="$%d"
+        format="RM %d"
     )
 
     monthly_rent = st.slider(
-        "Monthly Rent ($)",
+        "Monthly Rent (RM)",
         min_value=0,
         max_value=10000,
         value=2000,
         step=100,
-        format="$%d"
+        format="RM %d"
     )
 
     down_payment = st.slider(
-        "Down Payment ($)",
+        "Down Payment (RM)",
         min_value=0,
         max_value=house_price,
         value=min(60000, house_price),
         step=1000,
-        format="$%d"
+        format="RM %d"
     )
 
     loan_term = st.slider(
@@ -128,18 +128,18 @@ with right_column:
 
     st.metric(
         "House Price",
-        f"${house_price:,.2f}"
+        f"RM {house_price:,.2f}"
     )
 
     st.metric(
         "Down Payment",
-        f"${down_payment:,.2f}",
+        f"RM {down_payment:,.2f}",
         f"{down_payment_percentage:.2f}% of house price"
     )
 
     st.metric(
         "Principal (Loan Amount)",
-        f"${principal:,.2f}"
+        f"RM {principal:,.2f}"
     )
 
     st.metric(
@@ -149,17 +149,17 @@ with right_column:
 
     st.metric(
         "Annual Gross Rental",
-        f"${annual_gross_rental:,.2f}"
+        f"RM {annual_gross_rental:,.2f}"
     )
 
     st.metric(
         "Monthly Mortgage",
-        f"${monthly_mortgage:,.2f}"
+        f"RM {monthly_mortgage:,.2f}"
     )
 
     st.metric(
         "Annual Profit",
-        f"${annual_profit:,.2f}",
+        f"RM {annual_profit:,.2f}",
         delta_color="normal"
     )
 
