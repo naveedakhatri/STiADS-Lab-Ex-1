@@ -2,7 +2,7 @@
 import streamlit as st
 
 # --------------------------------------------------
-# RENTAL REAL ESTATE CALCULATOR
+# RENTAL REAL ESTATE CALCULATOR (Malayisa)
 # --------------------------------------------------
 
 st.set_page_config(
@@ -76,12 +76,12 @@ with left_column:
     )
 
     monthly_taxes = st.slider(
-        "Monthly Taxes ($)",
+        "Monthly Taxes (RM)",
         min_value=0,
         max_value=2000,
         value=200,
         step=10,
-        format="$%d"
+        format="RM %d"
     )
 
 # --------------------------------------------------
