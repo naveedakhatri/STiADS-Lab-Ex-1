@@ -6,14 +6,14 @@ import streamlit as st
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="Rental Real Estate Calculator (Malayisa)",
+    page_title="Rental Real Estate Calculator",
     page_icon="🏠",
     layout="wide"
 )
 
 st.title("Naveed Ahmed Khatri - M152520004")
 
-st.header("🏠 Rental Real Estate Calculator")
+st.header("🏠 Rental Real Estate Calculator (Malayisa")
 
 st.caption("Adjust the property inputs and view your results instantly.")
 
