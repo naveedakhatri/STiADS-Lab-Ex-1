@@ -6,7 +6,7 @@ import streamlit as st
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="Rental Real Estate Calculator",
+    page_title="Rental Real Estate Calculator (Malayisa)",
     page_icon="🏠",
     layout="wide"
 )
