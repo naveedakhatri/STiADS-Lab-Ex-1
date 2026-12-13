@@ -13,7 +13,7 @@ st.set_page_config(
 
 st.title("Naveed Ahmed Khatri - M152520004")
 
-st.header("🏠 Rental Real Estate Calculator (Malayisa")
+st.header("🏠 Rental Real Estate Calculator (Malayisa)")
 
 st.caption("Adjust the property inputs and view your results instantly.")
 
