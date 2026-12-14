@@ -37,7 +37,7 @@ The application allows users to evaluate the financial aspects of a rental prope
 
 Access the deployed calculator here:
 
-### [🏠 Open Rental Real Estate Calculator](https://stiads-lab-ex-1-naveed.streamlit.app/)
+### [Open Rental Real Estate Calculator](https://stiads-lab-ex-1-naveed.streamlit.app/)
 
 ## Author
 
