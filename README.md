@@ -37,4 +37,11 @@ The application allows users to evaluate the financial aspects of a rental prope
 
 Access the deployed calculator here:
 
-### [🏠
+### [🏠 Open Rental Real Estate Calculator](https://stiads-lab-ex-1-naveed.streamlit.app/)
+
+## Author
+
+**Naveed Ahmed Khatri**  
+**Matric Number:** M152520004
+
+Universiti Teknikal Malaysia Melaka (UTeM)
